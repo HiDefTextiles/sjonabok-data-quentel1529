@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-quentel1529",
+  "source_url": "https://www.metmuseum.org/art/collection/search/354657",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Eyn New Kunstlichboich",
+    "accessionNumber": "20.50.2(1-49)",
+    "objectDate": "1529",
+    "medium": "Woodcut",
+    "dimensions": "Overall: 7 7/8 x 5 1/2 in. (20 x 14 cm)",
+    "creditLine": "Rogers Fund, 1920",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "constituents": [
+      {
+        "constituentID": 85395,
+        "role": "Publisher",
+        "name": "Peter Quentel",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": ""
+      },
+      {
+        "constituentID": 162761,
+        "role": "Designer",
+        "name": "Woodcut border designed by Anton Woensam von Worms",
+        "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500014530",
+        "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q595741",
+        "gender": ""
+      }
+    ],
+    "isPublicDomain": true
+  },
+  "overview": {
+    "catalogue_note": "46 pages of designs incl. alphabets. Rogers Fund, 1920."
+  },
+  "provenance": [
+    {
+      "entry_as_listed": "Vendor: Bernard Quaritch, Ltd. (British)",
+      "source_url": "https://www.metmuseum.org/art/collection/search/354657"
+    }
+  ],
+  "exhibition_history": [
+    {
+      "entry_as_listed": "New York. The Metropolitan Museum of Art. \"Fashion and Virtue: Textile Patterns and the Print Revolution, 1520–1620,\" October 20, 2015–January 10, 2016.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/354657"
+    }
+  ],
+  "catalogue_raisonne": [
+    {
+      "entry_as_listed": "Lotz 3e",
+      "source_url": "https://www.metmuseum.org/art/collection/search/354657"
+    }
+  ],
+  "references": [
+    {
+      "citation_as_listed": "Arthur Lotz Bibliographie der Modelbücher Beschreibendes Verzeichnis der Stick und Spitzenmusterbücher des 16. und 17. Jahrhunderts. Stuttgart and London, 1963, cat. no. 3e, 42.",
+      "source_url": "https://www.metmuseum.org/art/collection/search/354657",
+      "title": "Bibliographie der Modelbücher",
+      "author_as_listed": "Arthur Lotz",
+      "links": []
+    }
+  ],
+  "linked_records": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/354657",
+      "role": "Museum object record",
+      "object_id": 354657
+    },
+    {
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/354657",
+      "role": "Museum object API"
+    }
+  ],
+  "access_notes": [],
+  "dataset_catalogue": {
+    "code": "quentel1529",
+    "title": "Eyn New Kunstlichboich",
+    "author": "designs probably by Anton Woensam von Worms (d. 1538)",
+    "publisher": "Peter Quentel",
+    "place": "Cologne",
+    "country": "Germany",
+    "year": "1529",
+    "year_note": "fifth edition of Quentel's first pattern book; four earlier editions 1527",
+    "kind": "printed pattern book (woodcut)",
+    "holder": "The Metropolitan Museum of Art",
+    "holder_place": "New York",
+    "accession": "20.50.2(1-49)",
+    "record_url": "https://www.metmuseum.org/art/collection/search/354657",
+    "rights": "Public domain (Met Open Access)",
+    "rights_source": "Met record: 'Public Domain'",
+    "images": "DP359624, DP361360-DP361414",
+    "chart_plates": "",
+    "notes": "46 pages of designs incl. alphabets. Rogers Fund, 1920.",
+    "lat": "50.9375",
+    "lon": "6.9603",
+    "status": "partly digitised (26 charts)",
+    "first_edition": "1527",
+    "copied_from": "",
+    "copied_note": "Met: patterns are close copies of Schönsperger's second book (Augsburg)."
+  },
+  "section_status": {
+    "provenance": "recorded",
+    "exhibition_history": "recorded",
+    "catalogue_raisonne": "recorded",
+    "references": "recorded"
+  }
+}
